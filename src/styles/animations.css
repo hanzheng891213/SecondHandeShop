@@ -1,0 +1,50 @@
+/* ===== 二手校园 - 动画关键帧 ===== */
+
+/* 卡片入场: 缩放 + 淡入 (front-skill scroll-driven-reveal) */
+@keyframes slide-fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(15vh);
+  }
+}
+
+/* 轮播入场 (front-skill carousel-elliptical) */
+@keyframes carousel-admission {
+  0%   { transform: translateX(100vw); }
+  100% { transform: translateX(0); }
+}
+
+/* 骨架屏闪烁 */
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* 淡入 */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* 上滑淡入 */
+@keyframes slide-up-fade {
+  from {
+    opacity: 0;
+    transform: translateY(20rpx);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 脉冲（通知红点） */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.15); }
+}
+
+/* 旋转加载 */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

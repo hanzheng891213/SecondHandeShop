@@ -1,0 +1,38 @@
+/* ===== 二手校园 - 全局基础样式 ===== */
+
+/* 在微信小程序中 :root 不一定生效，关键样式放在 page 上 */
+page {
+  font-family: var(--font-body);
+  font-size: 28rpx;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 安全区域适配 */
+.safe-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 单行省略 */
+.text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 两行省略 */
+.text-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+/* 统一 placeholder 颜色 */
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-tertiary);
+}

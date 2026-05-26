@@ -1,0 +1,67 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^App(.*)": "@/components/common/App$1.vue"
+    }
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "二手校园",
+    "navigationBarBackgroundColor": "#faf7f2",
+    "backgroundColor": "#faf7f2"
+  },
+  "tabBar": {
+    "color": "#9aaba2",
+    "selectedColor": "#0d9488",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/community/feed",
+        "text": "校园圈"
+      },
+      {
+        "pagePath": "pages/product/list",
+        "text": "淘好物"
+      },
+      {
+        "pagePath": "pages/message/list",
+        "text": "消息"
+      },
+      {
+        "pagePath": "pages/user/center",
+        "text": "我的"
+      }
+    ]
+  },
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "二手校园" } },
+    { "path": "pages/community/feed", "style": { "navigationBarTitleText": "校园圈" } },
+    { "path": "pages/community/feed-detail", "style": { "navigationBarTitleText": "动态详情" } },
+    { "path": "pages/community/publish-post", "style": { "navigationBarTitleText": "发布动态" } },
+    { "path": "pages/product/list", "style": { "navigationBarTitleText": "淘好物" } },
+    { "path": "pages/product/detail", "style": { "navigationBarTitleText": "商品详情" } },
+    { "path": "pages/product/publish", "style": { "navigationBarTitleText": "发布商品" } },
+    { "path": "pages/message/list", "style": { "navigationBarTitleText": "消息" } },
+    { "path": "pages/message/chat", "style": { "navigationBarTitleText": "" } },
+    { "path": "pages/message/notification", "style": { "navigationBarTitleText": "系统通知" } },
+    { "path": "pages/user/center", "style": { "navigationBarTitleText": "我的" } },
+    { "path": "pages/user/auth", "style": { "navigationBarTitleText": "登录" } },
+    { "path": "pages/user/profile", "style": { "navigationBarTitleText": "编辑资料" } },
+    { "path": "pages/user/verification", "style": { "navigationBarTitleText": "学籍认证" } },
+    { "path": "pages/user/credit", "style": { "navigationBarTitleText": "信用积分" } },
+    { "path": "pages/trade/order", "style": { "navigationBarTitleText": "我的交易" } },
+    { "path": "pages/trade/trade-detail", "style": { "navigationBarTitleText": "交易详情" } }
+  ],
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "all",
+      "packages": []
+    }
+  }
+}

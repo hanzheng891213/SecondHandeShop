@@ -1,0 +1,177 @@
+/* Font Awesome 6 Free - Minimal Custom Build for 二手校园 */
+/* Webfonts are loaded from /static/fonts/ */
+
+@font-face {
+  font-family: 'Font Awesome 6 Free Solid';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('./static/fonts/fa-solid-900.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Font Awesome 6 Free Regular';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./static/fonts/fa-regular-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Font Awesome 6 Brands';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./static/fonts/fa-brands-400.woff2') format('woff2');
+}
+
+.fa,
+.fas,
+.fa-solid {
+  font-family: 'Font Awesome 6 Free Solid', sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-rendering: auto;
+  display: inline-block;
+}
+
+.far,
+.fa-regular {
+  font-family: 'Font Awesome 6 Free Regular', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-rendering: auto;
+  display: inline-block;
+}
+
+.fab,
+.fa-brands {
+  font-family: 'Font Awesome 6 Brands', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-rendering: auto;
+  display: inline-block;
+}
+
+/* ===== Icon Unicode Mappings (Solid unless noted) ===== */
+
+/* Navigation & Actions */
+.fa-house::before             { content: '\f015'; }
+.fa-magnifying-glass::before  { content: '\f002'; }
+.fa-plus::before              { content: '\2b'; }
+.fa-circle-plus::before       { content: '\f055'; }
+.fa-xmark::before             { content: '\f00d'; }
+.fa-chevron-left::before      { content: '\f053'; }
+.fa-chevron-right::before     { content: '\f054'; }
+.fa-arrow-left::before        { content: '\f060'; }
+.fa-arrow-right::before       { content: '\f061'; }
+.fa-check::before             { content: '\f00d'; }
+.fa-circle-check::before      { content: '\f058'; }
+.fa-ellipsis::before          { content: '\f141'; }
+
+/* Tab Bar */
+.fa-compass::before           { content: '\f14e'; }
+.fa-bag-shopping::before      { content: '\f290'; }
+.fa-comments::before          { content: '\f086'; }
+.fa-user::before              { content: '\f007'; }
+
+/* Categories */
+.fa-book::before              { content: '\f02d'; }
+.fa-laptop::before            { content: '\f109'; }
+.fa-shirt::before             { content: '\f553'; }
+.fa-futbol::before            { content: '\f1e3'; }
+.fa-couch::before             { content: '\f4b8'; }
+.fa-heart::before             { content: '\f004'; }
+.fa-pencil::before            { content: '\f303'; }
+.fa-gift::before              { content: '\f06b'; }
+
+/* Social & Interaction */
+.fa-heart-solid::before       { content: '\f004'; }
+.fa-heart-regular::before     { content: '\f004'; }
+.fa-star::before              { content: '\f005'; }
+.fa-star-solid::before        { content: '\f005'; }
+.fa-star-regular::before      { content: '\f005'; }
+.fa-bookmark::before          { content: '\f02e'; }
+.fa-bookmark-solid::before    { content: '\f02e'; }
+.fa-bookmark-regular::before  { content: '\f02e'; }
+.fa-share::before             { content: '\f064'; }
+.fa-thumbs-up::before         { content: '\f164'; }
+
+/* Status & Semantic */
+.fa-circle::before            { content: '\f111'; }
+.fa-circle-exclamation::before{ content: '\f06a'; }
+.fa-triangle-exclamation::before { content: '\f071'; }
+.fa-circle-info::before       { content: '\f05a'; }
+.fa-shield-halved::before    { content: '\f3ed'; }
+.fa-certificate::before       { content: '\f0a3'; }
+.fa-crown::before             { content: '\f521'; }
+.fa-seedling::before          { content: '\f4d8'; }
+.fa-medal::before             { content: '\f5a2'; }
+
+/* Communication */
+.fa-comment::before           { content: '\f075'; }
+.fa-comment-dots::before      { content: '\f4ad'; }
+.fa-paper-plane::before       { content: '\f1d8'; }
+.fa-bell::before              { content: '\f0f3'; }
+.fa-envelope::before          { content: '\f0e0'; }
+.fa-phone::before             { content: '\f095'; }
+.fa-weixin::before            { content: '\f1d7'; }  /* brands */
+
+/* Files & Media */
+.fa-image::before             { content: '\f03e'; }
+.fa-camera::before            { content: '\f030'; }
+.fa-images::before            { content: '\f302'; }
+.fa-file-image::before        { content: '\f1c5'; }
+.fa-folder::before            { content: '\f07b'; }
+
+/* Map & Location */
+.fa-location-dot::before      { content: '\f3c5'; }
+.fa-location-crosshairs::before { content: '\f601'; }
+.fa-map-pin::before           { content: '\f276'; }
+
+/* User & Profile */
+.fa-user-pen::before          { content: '\f4ff'; }
+.fa-graduation-cap::before    { content: '\f19d'; }
+.fa-id-card::before           { content: '\f2c2'; }
+.fa-right-from-bracket::before{ content: '\f2f5'; }
+
+/* Commerce */
+.fa-cart-shopping::before     { content: '\f07a'; }
+.fa-tag::before               { content: '\f02b'; }
+.fa-tags::before              { content: '\f02c'; }
+.fa-handshake::before         { content: '\f2b5'; }
+
+/* Settings & UI */
+.fa-gear::before              { content: '\f013'; }
+.fa-moon::before              { content: '\f186'; }
+.fa-sun::before               { content: '\f185'; }
+.fa-palette::before           { content: '\f53f'; }
+
+/* Misc */
+.fa-clock::before             { content: '\f017'; }
+.fa-calendar::before          { content: '\f133'; }
+.fa-eye::before               { content: '\f06e'; }
+.fa-face-smile::before        { content: '\f118'; }
+.fa-spinner::before           { content: '\f110'; }
+.fa-box::before               { content: '\f466'; }
+.fa-box-open::before          { content: '\f49e'; }
+.fa-fire::before              { content: '\f06d'; }
+.fa-newspaper::before         { content: '\f1ea'; }
+.fa-pen-to-square::before     { content: '\f044'; }
+.fa-trash::before             { content: '\f1f8'; }
+
+/* Spin animation */
+.fa-spin {
+  animation: fa-spin 1s linear infinite;
+}
+
+@keyframes fa-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

@@ -1,0 +1,68 @@
+/* ===== 二手校园 - 亮色主题 (front-skill theme-system.md) ===== */
+:root {
+  /* === Surface === */
+  --bg-primary: #faf7f2;
+  --bg-secondary: #f3efe8;
+  --bg-card: #ffffff;
+  --bg-card-hover: #fefcf8;
+  --bg-overlay: rgba(26, 37, 32, 0.4);
+
+  /* === Text === */
+  --text-primary: #2d3530;
+  --text-secondary: #6b7b72;
+  --text-tertiary: #9aaba2;
+  --text-inverse: #faf7f2;
+
+  /* === Brand === */
+  --accent: #0d9488;
+  --accent-bright: #14b8a6;
+  --accent-dim: #0f766e;
+  --accent-glow: rgba(13, 148, 136, 0.14);
+  --accent-warm: #f97316;
+  --accent-warm-dim: #ea580c;
+
+  /* === Semantic === */
+  --trust-gold: #d97706;
+  --trust-gold-bg: rgba(217, 119, 6, 0.1);
+  --danger: #e05a4a;
+  --danger-bg: rgba(224, 90, 74, 0.08);
+  --success: #16a34a;
+  --warning: #f59e0b;
+
+  /* === Borders & Shadows === */
+  --border-color: rgba(45, 53, 48, 0.08);
+  --border-accent: rgba(13, 148, 136, 0.2);
+  --shadow-sm: 0 1px 3px rgba(45, 53, 48, 0.06);
+  --shadow-md: 0 4px 12px rgba(45, 53, 48, 0.08);
+  --shadow-lg: 0 12px 32px rgba(45, 53, 48, 0.1);
+  --shadow-card-hover: 0 8px 24px rgba(45, 53, 48, 0.12);
+
+  /* === Typography === */
+  --font-display: 'STKaiti', 'KaiTi', '楷体', 'STSong', 'SimSun', '宋体', serif;
+  --font-body: 'PingFang SC', 'Microsoft YaHei', '微软雅黑', 'Hiragino Sans GB', 'SimSun', '宋体', sans-serif;
+  --font-mono: 'Courier New', 'Consolas', 'Menlo', 'SF Mono', monospace;
+
+  /* === Spacing === */
+  --space-xs: 4rpx;
+  --space-sm: 8rpx;
+  --space-md: 16rpx;
+  --space-lg: 24rpx;
+  --space-xl: 32rpx;
+  --space-2xl: 48rpx;
+  --space-3xl: 64rpx;
+
+  /* === Radii === */
+  --radius-sm: 6rpx;
+  --radius-md: 12rpx;
+  --radius-lg: 20rpx;
+  --radius-xl: 28rpx;
+  --radius-full: 9999rpx;
+
+  /* === Motion === */
+  --ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.6, 1);
+  --ease-spring: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+}

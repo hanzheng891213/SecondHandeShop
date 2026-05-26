@@ -1,0 +1,30 @@
+/* ===== 二手校园 - 暗色主题 (front-skill theme-system.md) ===== */
+/* 通过 page.dark 类切换（微信小程序兼容方案） */
+
+page.dark {
+  --bg-primary: #1a2520;
+  --bg-secondary: #1f2d27;
+  --bg-card: #25332c;
+  --bg-card-hover: #2a3a32;
+  --bg-overlay: rgba(0, 0, 0, 0.55);
+
+  --text-primary: #e8e6e1;
+  --text-secondary: #a8b5ad;
+  --text-tertiary: #6b7b72;
+  --text-inverse: #1a2520;
+
+  --accent: #2dd4bf;
+  --accent-bright: #5eead4;
+  --accent-dim: #14b8a6;
+  --accent-glow: rgba(45, 212, 191, 0.16);
+
+  --trust-gold-bg: rgba(251, 191, 36, 0.12);
+  --danger-bg: rgba(248, 113, 113, 0.1);
+
+  --border-color: rgba(232, 230, 225, 0.08);
+  --border-accent: rgba(45, 212, 191, 0.18);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.4);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.35);
+}

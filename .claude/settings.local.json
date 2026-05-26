@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vue-tsc *)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx vite *)",
+      "Bash(timeout 5 npx tsx src/server.ts)",
+      "Bash(cd /tmp)",
+      "Bash(npx degit *)",
+      "Bash(git ls-remote *)",
+      "Bash(npx uni *)",
+      "Bash(mkdir -p \"D:/Code/Front/SecondHandeShop/src/static/fonts\")",
+      "Bash(cp \"D:/Code/Front/SecondHandeShop/node_modules/@fortawesome/fontawesome-free/webfonts/\"*.woff2 \"D:/Code/Front/SecondHandeShop/src/static/fonts/\")"
+    ]
+  }
+}
