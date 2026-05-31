@@ -1,6 +1,7 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { communityApi } from '@/api/community'
+import { mockFeedPosts } from '@/api/mock'
 import { getStorage, setStorage } from '@/utils/storage'
 import type { FeedPost, Comment } from '@/types'
 
@@ -37,6 +38,10 @@ export const useCommunityStore = defineStore('community', () => {
       console.error('获取动态失败:', err)
     } finally {
       loading.value = false
+      if (feedPosts.value.length === 0) {
+        feedPosts.value = [...mockFeedPosts]
+        hasMore.value = false
+      }
     }
   }
 

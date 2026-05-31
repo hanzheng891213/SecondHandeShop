@@ -31,7 +31,7 @@
         @click.stop="emit('like')"
       >
         <FaIcon
-          :icon="post.isLiked ? 'heart' : 'heart'"
+          icon="heart"
           :solid="post.isLiked"
           :regular="!post.isLiked"
           size="32rpx"

@@ -1,0 +1,29 @@
+/* ===== uni-ui Teal 主题映射 ===== */
+/* 将 uni-ui 默认变量映射到校易通设计系统 */
+
+:root {
+  --uni-primary: var(--accent);
+  --uni-primary-color: var(--accent);
+  --uni-success: var(--color-success);
+  --uni-warning: var(--color-warning);
+  --uni-danger: var(--color-danger);
+
+  --uni-text-color: var(--text-primary);
+  --uni-text-color-grey: var(--text-secondary);
+  --uni-text-color-placeholder: var(--text-placeholder);
+
+  --uni-bg-color: var(--bg-page);
+  --uni-bg-color-grey: var(--bg-secondary);
+  --uni-bg-color-hover: var(--bg-hover);
+
+  --uni-border-color: var(--border-default);
+  --uni-border-radius: var(--radius-md);
+
+  --uni-font-size-base: var(--font-size-md);
+  --uni-font-size-sm: var(--font-size-sm);
+  --uni-font-size-lg: var(--font-size-lg);
+
+  --uni-spacing-sm: var(--space-sm);
+  --uni-spacing-base: var(--space-md);
+  --uni-spacing-lg: var(--space-lg);
+}

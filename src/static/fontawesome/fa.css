@@ -6,7 +6,7 @@
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url('./static/fonts/fa-solid-900.woff2') format('woff2');
+  src: url('../fonts/fa-solid-900.woff2') format('woff2');
 }
 
 @font-face {
@@ -14,7 +14,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url('./static/fonts/fa-regular-400.woff2') format('woff2');
+  src: url('../fonts/fa-regular-400.woff2') format('woff2');
 }
 
 @font-face {
@@ -22,7 +22,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url('./static/fonts/fa-brands-400.woff2') format('woff2');
+  src: url('../fonts/fa-brands-400.woff2') format('woff2');
 }
 
 .fa,
@@ -65,15 +65,22 @@
 .fa-house::before             { content: '\f015'; }
 .fa-magnifying-glass::before  { content: '\f002'; }
 .fa-plus::before              { content: '\2b'; }
+.fa-minus::before             { content: '\f068'; }
 .fa-circle-plus::before       { content: '\f055'; }
 .fa-xmark::before             { content: '\f00d'; }
+.fa-circle-xmark::before      { content: '\f057'; }
 .fa-chevron-left::before      { content: '\f053'; }
 .fa-chevron-right::before     { content: '\f054'; }
 .fa-arrow-left::before        { content: '\f060'; }
 .fa-arrow-right::before       { content: '\f061'; }
-.fa-check::before             { content: '\f00d'; }
+.fa-arrow-up::before          { content: '\f062'; }
+.fa-arrow-down::before        { content: '\f063'; }
+.fa-check::before             { content: '\f00c'; }
 .fa-circle-check::before      { content: '\f058'; }
 .fa-ellipsis::before          { content: '\f141'; }
+.fa-lock::before              { content: '\f023'; }
+.fa-eye-slash::before         { content: '\f070'; }
+.fa-border-all::before        { content: '\f84c'; }
 
 /* Tab Bar */
 .fa-compass::before           { content: '\f14e'; }
@@ -97,6 +104,7 @@
 .fa-star::before              { content: '\f005'; }
 .fa-star-solid::before        { content: '\f005'; }
 .fa-star-regular::before      { content: '\f005'; }
+.fa-star-half-stroke::before  { content: '\f5c0'; }
 .fa-bookmark::before          { content: '\f02e'; }
 .fa-bookmark-solid::before    { content: '\f02e'; }
 .fa-bookmark-regular::before  { content: '\f02e'; }

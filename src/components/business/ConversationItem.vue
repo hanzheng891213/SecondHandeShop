@@ -18,9 +18,11 @@
         <text class="conv-item__preview text-ellipsis">
           {{ conversation.lastMessage?.content || '暂无消息' }}
         </text>
-        <view v-if="conversation.unreadCount > 0" class="conv-item__badge">
-          {{ conversation.unreadCount > 99 ? '99+' : conversation.unreadCount }}
-        </view>
+        <uni-badge
+          v-if="conversation.unreadCount > 0"
+          :text="conversation.unreadCount > 99 ? '99+' : String(conversation.unreadCount)"
+          type="error"
+        />
       </view>
     </view>
   </view>
@@ -89,19 +91,5 @@ const defaultAvatar = '/static/images/default-avatar.png'
   flex: 1;
   font-size: var(--font-size-sm);
   color: var(--text-tertiary);
-}
-
-.conv-item__badge {
-  min-width: 36rpx;
-  height: 36rpx;
-  border-radius: 18rpx;
-  background: var(--danger);
-  color: #fff;
-  font-size: var(--font-size-xs);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 8rpx;
-  animation: pulse 2s infinite;
 }
 </style>

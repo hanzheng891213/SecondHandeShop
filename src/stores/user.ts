@@ -50,6 +50,20 @@ export const useUserStore = defineStore('user', () => {
     }
   }
 
+  async function loginWithPassword(email: string, password: string) {
+    const res = await userApi.loginWithPassword(email, password)
+    if (res.code === 0 && res.data) {
+      token.value = res.data.token
+      userId.value = res.data.user._id
+      userInfo.value = res.data.user
+      setStorage('user_token', token.value)
+      setStorage('user_id', userId.value)
+      setStorage('user_info', userInfo.value)
+    } else {
+      throw new Error(res.message || '登录失败')
+    }
+  }
+
   function logout() {
     token.value = null
     userId.value = null
@@ -94,6 +108,6 @@ export const useUserStore = defineStore('user', () => {
 
   return {
     token, userId, userInfo, creditScore, isLoggedIn,
-    login, logout, fetchProfile, updateProfile, submitVerification, fetchCredit
+    login, loginWithPassword, logout, fetchProfile, updateProfile, submitVerification, fetchCredit
   }
 })

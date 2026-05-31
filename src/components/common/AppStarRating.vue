@@ -31,7 +31,7 @@ const emit = defineEmits<{ 'update:modelValue': [value: number] }>()
 function starIcon(index: number): string {
   const v = props.modelValue
   if (v >= index) return 'star'
-  if (v >= index - 0.5) return 'star'
+  if (v >= index - 0.5) return 'star-half-stroke'
   return 'star'
 }
 

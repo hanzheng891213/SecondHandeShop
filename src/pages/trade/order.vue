@@ -2,18 +2,12 @@
   <view class="order-page">
     <AppNavbar title="我的交易" show-back />
 
-    <!-- 标签切换 -->
-    <view class="order-tabs">
-      <view
-        v-for="tab in tabs"
-        :key="tab.key"
-        class="order-tab"
-        :class="{ 'order-tab--active': activeTab === tab.key }"
-        @click="activeTab = tab.key"
-      >
-        {{ tab.label }}
-      </view>
-    </view>
+    <uni-segmented-control
+      :current="currentTab"
+      :values="tabValues"
+      active-color="var(--accent)"
+      @clickItem="onTabClick"
+    />
 
     <AppEmpty
       icon="🤝"
@@ -26,13 +20,12 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
-const tabs = [
-  { key: 'all', label: '全部' },
-  { key: 'reserved', label: '已预约' },
-  { key: 'met', label: '已面交' },
-  { key: 'completed', label: '已完成' }
-]
-const activeTab = ref('all')
+const tabValues = ['全部', '已预约', '已面交', '已完成']
+const currentTab = ref(0)
+
+function onTabClick(e: { currentIndex: number }) {
+  currentTab.value = e.currentIndex
+}
 </script>
 
 <style lang="scss" scoped>
@@ -41,35 +34,7 @@ const activeTab = ref('all')
   min-height: 100vh;
 }
 
-.order-tabs {
-  display: flex;
-  background: var(--bg-card);
-  border-bottom: 1rpx solid var(--border-color);
-}
-
-.order-tab {
-  flex: 1;
-  text-align: center;
-  padding: var(--space-md);
-  font-size: var(--font-size-md);
-  color: var(--text-secondary);
-  position: relative;
-
-  &--active {
-    color: var(--accent);
-    font-weight: 500;
-
-    &::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 40rpx;
-      height: 4rpx;
-      background: var(--accent);
-      border-radius: 2rpx;
-    }
-  }
+.uni-segmented-control {
+  margin: var(--space-md) var(--space-lg);
 }
 </style>

@@ -12,14 +12,35 @@
           更多 <FaIcon icon="chevron-right" size="24rpx" />
         </text>
       </view>
-      <view class="hot-products">
-        <ProductCard
-          v-for="product in productStore.hotProducts.slice(0, 4)"
-          :key="product._id"
-          :product="product"
-          @click="goToDetail(product._id)"
-        />
-      </view>
+      <swiper
+        v-if="productStore.hotProducts.length > 0"
+        class="hot-swiper"
+        :autoplay="true"
+        :circular="true"
+        :interval="3500"
+        :duration="500"
+        indicator-dots
+        indicator-color="rgba(0,0,0,0.2)"
+        indicator-active-color="var(--accent-warm)"
+      >
+        <swiper-item v-for="product in productStore.hotProducts" :key="product._id">
+          <view class="swiper-card" @click="goToDetail(product._id)">
+            <image :src="product.images[0]" mode="aspectFill" class="swiper-card__img" />
+            <view class="swiper-card__info">
+              <text class="swiper-card__title">{{ product.title }}</text>
+              <view class="swiper-card__bottom">
+                <view class="swiper-card__price-row">
+                  <text class="swiper-card__price">¥{{ product.price }}</text>
+                  <text v-if="product.originalPrice" class="swiper-card__original">¥{{ product.originalPrice }}</text>
+                </view>
+                <view class="swiper-card__add-btn" @click.stop="addToCart(product)">
+                  <FaIcon icon="cart-plus" color="#fff" size="32rpx" />
+                </view>
+              </view>
+            </view>
+          </view>
+        </swiper-item>
+      </swiper>
       <AppEmpty
         v-if="productStore.hotProducts.length === 0"
         icon="tag"
@@ -64,10 +85,13 @@ import { computed, onMounted } from 'vue'
 import { useProductStore } from '@/stores/product'
 import { useCommunityStore } from '@/stores/community'
 import { useUserStore } from '@/stores/user'
+import { useCartStore } from '@/stores/cart'
+import type { Product } from '@/types'
 
 const productStore = useProductStore()
 const communityStore = useCommunityStore()
 const userStore = useUserStore()
+const cartStore = useCartStore()
 
 const recentPosts = computed(() => communityStore.feedPosts.slice(0, 3))
 
@@ -76,7 +100,12 @@ onMounted(() => {
   communityStore.fetchFeed(true)
 })
 
-function goToList(category?: string) {
+function addToCart(product: Product) {
+  cartStore.addItem(product)
+  uni.showToast({ title: '已加入购物车', icon: 'success' })
+}
+
+function goToList(_category?: string) {
   uni.switchTab({ url: '/pages/product/list' })
 }
 
@@ -121,14 +150,15 @@ function goToPublish() {
 }
 
 .home-section {
-  padding: var(--space-lg);
+  padding: var(--space-md);
 }
 
 .section-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: var(--space-lg);
+  margin-bottom: var(--space-md);
+  padding: 0 var(--space-sm);
 }
 
 .section-title {
@@ -142,14 +172,76 @@ function goToPublish() {
   color: var(--accent);
 }
 
-.hot-products {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-md);
+.hot-swiper {
+  width: 100%;
+  height: 480rpx;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
 }
 
-.hot-products .product-card {
-  width: calc(50% - var(--space-md) / 2);
+.swiper-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-card__img {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-card__info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-lg) var(--space-md) var(--space-md);
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.65));
+}
+
+.swiper-card__title {
+  color: #fff;
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  display: block;
+  margin-bottom: var(--space-sm);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.swiper-card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.swiper-card__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+}
+
+.swiper-card__price {
+  color: var(--accent-warm);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.swiper-card__original {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: var(--font-size-sm);
+  text-decoration: line-through;
+}
+
+.swiper-card__add-btn {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: var(--accent-warm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .publish-fab {

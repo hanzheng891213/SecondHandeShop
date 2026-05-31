@@ -19,6 +19,7 @@ onLaunch(() => {
 <style lang="scss">
 @import '@/styles/theme-light.css';
 @import '@/styles/theme-dark.css';
+@import '@/styles/uni-ui-theme.css';
 @import '@/styles/base.scss';
 @import '@/styles/animations.css';
 @import '@/static/fontawesome/fa.css';

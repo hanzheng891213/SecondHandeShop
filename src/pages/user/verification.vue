@@ -8,18 +8,29 @@
         <text>认证你的学籍身份，获得认证标识，提升交易信誉度</text>
       </view>
 
-      <view class="form-group">
-        <text class="form-label">真实姓名</text>
-        <input v-model="form.realName" class="form-input" placeholder="请输入真实姓名" />
-      </view>
-      <view class="form-group">
-        <text class="form-label">学号</text>
-        <input v-model="form.studentId" class="form-input" type="text" placeholder="请输入学号" />
-      </view>
-      <view class="form-group">
-        <text class="form-label">学校名称</text>
-        <input v-model="form.universityName" class="form-input" placeholder="请输入学校全称" />
-      </view>
+      <uni-forms ref="formRef" :model="form" :rules="rules" label-width="0">
+        <uni-forms-item name="realName">
+          <uni-easyinput
+            v-model="form.realName"
+            placeholder="请输入真实姓名"
+            :styles="{ background: 'var(--bg-secondary)', borderColor: 'transparent' }"
+          />
+        </uni-forms-item>
+        <uni-forms-item name="studentId">
+          <uni-easyinput
+            v-model="form.studentId"
+            placeholder="请输入学号"
+            :styles="{ background: 'var(--bg-secondary)', borderColor: 'transparent' }"
+          />
+        </uni-forms-item>
+        <uni-forms-item name="universityName">
+          <uni-easyinput
+            v-model="form.universityName"
+            placeholder="请输入学校全称"
+            :styles="{ background: 'var(--bg-secondary)', borderColor: 'transparent' }"
+          />
+        </uni-forms-item>
+      </uni-forms>
 
       <view class="form-group">
         <text class="form-label">学生证照片（选填）</text>
@@ -53,18 +64,45 @@
 <script setup lang="ts">
 import { ref, reactive } from 'vue'
 import { useUserStore } from '@/stores/user'
+import { isValidStudentId } from '@/utils/validate'
 
 const userStore = useUserStore()
+const formRef = ref()
 const studentCardImg = ref('')
 
 const form = reactive({ realName: '', studentId: '', universityName: '' })
+
+const rules = {
+  realName: {
+    rules: [{ required: true, errorMessage: '请输入真实姓名' }]
+  },
+  studentId: {
+    rules: [
+      { required: true, errorMessage: '请输入学号' },
+      {
+        validateFunction: (rule: unknown, value: string) => {
+          if (!isValidStudentId(value)) return '学号格式不正确（6-12位数字）'
+          return true
+        }
+      }
+    ]
+  },
+  universityName: {
+    rules: [{ required: true, errorMessage: '请输入学校名称' }]
+  }
+}
 
 function uploadStudentCard() {
   uni.chooseImage({ count: 1, sizeType: ['compressed'], sourceType: ['album', 'camera'], success: res => { studentCardImg.value = res.tempFilePaths[0] } })
 }
 
 async function submit() {
-  if (!form.realName || !form.studentId || !form.universityName) { uni.showToast({ title: '请填写完整信息', icon: 'none' }); return }
+  try {
+    await formRef.value?.validate?.()
+  } catch {
+    uni.showToast({ title: '请填写完整信息', icon: 'none' })
+    return
+  }
   try {
     await userStore.submitVerification({ ...form, studentCardImage: studentCardImg.value })
     uni.showToast({ title: '提交成功，等待审核', icon: 'success' })

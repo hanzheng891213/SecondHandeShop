@@ -1,14 +1,10 @@
 <template>
   <view class="publish-page">
-    <view class="steps">
-      <view v-for="(step, i) in steps" :key="i" class="step" :class="{ 'step--active': i === currentStep, 'step--done': i < currentStep }">
-        <view class="step__dot">
-          <FaIcon v-if="i < currentStep" icon="check" size="22rpx" color="#fff" />
-          <text v-else>{{ i + 1 }}</text>
-        </view>
-        <text class="step__label">{{ step }}</text>
-      </view>
-    </view>
+    <uni-steps
+      :options="stepOptions"
+      :active="currentStep"
+      active-color="var(--accent)"
+    />
 
     <view v-if="currentStep === 0" class="step-content">
       <text class="step-title"><FaIcon icon="images" size="32rpx" color="var(--accent)" /> 选择商品图片</text>
@@ -97,7 +93,11 @@ import type { ProductCategory, ProductCondition, ProductFormData } from '@/types
 const productStore = useProductStore()
 const { chooseLocation } = useLocation()
 
-const steps = ['上传图片', '填写信息', '选择地点']
+const stepOptions = [
+  { title: '上传图片' },
+  { title: '填写信息' },
+  { title: '选择地点' }
+]
 const currentStep = ref(0)
 const images = ref<string[]>([])
 const priceStr = ref('')
@@ -150,13 +150,9 @@ async function submit() {
 
 <style lang="scss" scoped>
 .publish-page { background: var(--bg-primary); min-height: 100vh; padding-bottom: 160rpx; }
-.steps { display: flex; justify-content: center; gap: var(--space-2xl); padding: var(--space-lg); border-bottom: 1rpx solid var(--border-color); }
-.step { display: flex; flex-direction: column; align-items: center; gap: var(--space-xs); }
-.step__dot { width: 48rpx; height: 48rpx; border-radius: 50%; background: var(--bg-secondary); color: var(--text-tertiary); font-size: var(--font-size-sm); display: flex; align-items: center; justify-content: center; }
-.step--active .step__dot { background: var(--accent); color: #fff; }
-.step--done .step__dot { background: var(--accent-dim); color: #fff; }
-.step__label { font-size: var(--font-size-xs); color: var(--text-tertiary); }
-.step--active .step__label { color: var(--accent); }
+
+.uni-steps { padding: var(--space-lg); border-bottom: 1rpx solid var(--border-color); background: var(--bg-card); }
+
 .step-content { padding: var(--space-xl) var(--space-lg); }
 .step-title { font-size: var(--font-size-xl); font-weight: 600; color: var(--text-primary); margin-bottom: var(--space-xl); display: flex; align-items: center; gap: var(--space-sm); }
 .image-grid { display: flex; flex-wrap: wrap; gap: var(--space-md); }
