@@ -200,85 +200,201 @@ export const mockFeedPosts: FeedPost[] = [
     content: '图书馆三楼新到了一批考研座位，有需要的同学可以去预约啦～先到先得！',
     images: [img('lib1'), img('lib2'), img('lib3')],
     location: '图书馆',
-    likeCount: 128, commentCount: 23, isLiked: false, isBookmarked: false,
-    createdAt: hoursAgo(2)
+    likeCount: 128, commentCount: 3, isLiked: false, isBookmarked: false,
+    createdAt: hoursAgo(1)
   },
   {
     _id: uid('post'), userId: 'dev_user_003', userNickname: '运动达人',
     userAvatar: img('av3', 200, 200),
-    content: '今天下午4点篮球场见！有没有一起打球的兄弟？🏀',
-    images: [img('basketball1')],
+    content: '今天下午4点篮球场见！有没有一起打球的兄弟？篮球场翻新了，地板超棒！',
+    images: [img('basketball1'), img('basketball2'), img('basketball3')],
     location: '篮球场',
-    likeCount: 56, commentCount: 18, isLiked: true, isBookmarked: false,
-    createdAt: hoursAgo(5)
+    likeCount: 56, commentCount: 4, isLiked: true, isBookmarked: false,
+    createdAt: hoursAgo(3)
   },
   {
     _id: uid('post'), userId: 'dev_user_011', userNickname: '美食探店家',
     userAvatar: img('av11', 200, 200),
-    content: '二食堂新开了螺蛳粉窗口！亲测好吃，料很足，推荐加酸笋',
+    content: '二食堂新开了螺蛳粉窗口！亲测好吃，料很足，推荐加酸笋和腐竹，阿姨不手抖！',
     images: [img('food1'), img('food2'), img('food3'), img('food4')],
     location: '二食堂',
-    likeCount: 256, commentCount: 45, isLiked: false, isBookmarked: true,
-    createdAt: hoursAgo(8)
+    likeCount: 256, commentCount: 5, isLiked: false, isBookmarked: true,
+    createdAt: hoursAgo(6)
   },
   {
     _id: uid('post'), userId: 'dev_user_012', userNickname: '摄影协会',
     userAvatar: img('av12', 200, 200),
-    content: '秋天的校园太美了，分享一组银杏大道的照片～',
+    content: '秋天的校园太美了，分享一组银杏大道的照片～大家有空一定要去走走',
     images: [img('campus1'), img('campus2'), img('campus3'), img('campus4'), img('campus5'), img('campus6'), img('campus7'), img('campus8'), img('campus9')],
     location: '银杏大道',
-    likeCount: 432, commentCount: 67, isLiked: false, isBookmarked: false,
+    likeCount: 432, commentCount: 4, isLiked: false, isBookmarked: false,
     createdAt: daysAgo(1)
   },
   {
     _id: uid('post'), userId: 'dev_user_005', userNickname: '爱美女孩',
     userAvatar: img('av5', 200, 200),
-    content: '有没有姐妹一起拼单买防晒霜的？安耐晒买二送一！',
+    content: '有没有姐妹一起拼单买防晒霜的？安耐晒买二送一，已经凑了一个人了，还差一个！',
     images: [img('sunscreen1')],
-    likeCount: 34, commentCount: 12, isLiked: false, isBookmarked: false,
+    likeCount: 34, commentCount: 3, isLiked: false, isBookmarked: false,
     createdAt: daysAgo(1)
   },
   {
     _id: uid('post'), userId: 'dev_user_013', userNickname: '考研er',
     userAvatar: img('av13', 200, 200),
-    content: '出一套全新的考研数学一复习全书，买错了用不上，有需要的私聊',
+    content: '出一套全新的考研数学一复习全书（李永乐版），买错了用不上，有需要的私聊，价格好商量',
     images: [img('bookset1'), img('bookset2')],
     location: '考研自习室',
-    likeCount: 78, commentCount: 15, isLiked: true, isBookmarked: true,
-    createdAt: daysAgo(2)
+    likeCount: 78, commentCount: 3, isLiked: true, isBookmarked: true,
+    createdAt: daysAgo(1)
   },
   {
     _id: uid('post'), userId: 'dev_user_014', userNickname: '猫奴一枚',
     userAvatar: img('av14', 200, 200),
-    content: '在宿舍楼下发现一只超可爱的小橘猫！有人知道是谁养的吗？',
+    content: '在宿舍楼下发现一只超可爱的小橘猫！有人知道是谁养的吗？每天都在同一个位置晒太阳',
     images: [img('cat1'), img('cat2'), img('cat3'), img('cat4')],
     location: '9号宿舍楼',
-    likeCount: 567, commentCount: 89, isLiked: false, isBookmarked: false,
-    createdAt: daysAgo(3)
+    likeCount: 567, commentCount: 4, isLiked: false, isBookmarked: false,
+    createdAt: daysAgo(2)
   },
   {
     _id: uid('post'), userId: 'dev_user_015', userNickname: '吉他手',
     userAvatar: img('av15', 200, 200),
-    content: '这周五晚上7点操场有露天音乐会，欢迎大家来听～',
-    images: [img('music1')],
+    content: '这周五晚上7点操场有露天音乐会！有吉他弹唱、乐队表演，欢迎大家来听～',
+    images: [img('music1'), img('music2')],
     location: '操场',
-    likeCount: 189, commentCount: 34, isLiked: false, isBookmarked: false,
+    likeCount: 189, commentCount: 3, isLiked: false, isBookmarked: false,
+    createdAt: daysAgo(2)
+  },
+  {
+    _id: uid('post'), userId: 'dev_user_006', userNickname: '编程小能手',
+    userAvatar: img('av6', 200, 200),
+    content: '有偿帮写Python大作业和数据分析，计算机学院研究生，质量保证，需要的同学私聊～',
+    images: [],
+    location: '计算机学院',
+    likeCount: 45, commentCount: 3, isLiked: false, isBookmarked: false,
+    createdAt: daysAgo(3)
+  },
+  {
+    _id: uid('post'), userId: 'dev_user_008', userNickname: '跑步爱好者',
+    userAvatar: img('av8', 200, 200),
+    content: '寻跑友！每天早上6:30操场晨跑5公里，配速6分左右，男女不限，一起坚持打卡！',
+    images: [img('run1'), img('run2')],
+    location: '操场',
+    likeCount: 92, commentCount: 3, isLiked: true, isBookmarked: false,
+    createdAt: daysAgo(3)
+  },
+  {
+    _id: uid('post'), userId: 'dev_user_009', userNickname: '动漫社社长',
+    userAvatar: img('av9', 200, 200),
+    content: '动漫社招新啦！不论你是看番大佬还是绘画大触，都欢迎加入我们～每周五晚7点活动中心301',
+    images: [img('anime1'), img('anime2'), img('anime3'), img('anime4')],
+    location: '学生活动中心',
+    likeCount: 203, commentCount: 3, isLiked: false, isBookmarked: true,
     createdAt: daysAgo(4)
+  },
+  {
+    _id: uid('post'), userId: 'dev_user_010', userNickname: '学霸笔记',
+    userAvatar: img('av10', 200, 200),
+    content: '分享我整理的《概率论与数理统计》期末复习笔记，需要的同学扣1，人多的话我做成PDF发网盘链接',
+    images: [img('note1'), img('note2'), img('note3')],
+    location: '图书馆',
+    likeCount: 345, commentCount: 5, isLiked: false, isBookmarked: false,
+    createdAt: daysAgo(5)
   }
 ]
 
 // ========== 评论 ==========
 
+function cmt(post: FeedPost, userId: string, nick: string, avatarSeed: string, content: string, hoursAgoVal: number, replyTo?: string, replyToNickname?: string): Comment {
+  return {
+    _id: uid('cmt'), postId: post._id, userId, userNickname: nick,
+    userAvatar: img(avatarSeed, 100, 100),
+    content, createdAt: hoursAgo(hoursAgoVal),
+    replyTo, replyToNickname
+  }
+}
+
+const P = mockFeedPosts // shorthand
+
 export const mockComments: Record<string, Comment[]> = {
-  [mockFeedPosts[0]._id]: [
-    { _id: uid('cmt'), postId: mockFeedPosts[0]._id, userId: 'dev_user_002', userNickname: '数码控', userAvatar: img('av2', 100, 100), content: '谢谢提醒！已经约到了', createdAt: hoursAgo(1) },
-    { _id: uid('cmt'), postId: mockFeedPosts[0]._id, userId: 'dev_user_003', userNickname: '运动达人', userAvatar: img('av3', 100, 100), content: '考研加油！', createdAt: hoursAgo(1) },
-    { _id: uid('cmt'), postId: mockFeedPosts[0]._id, userId: 'dev_user_001', userNickname: '校园小助手', userAvatar: img('avatar', 100, 100), content: '不客气，大家互相帮助～', createdAt: hoursAgo(1), replyTo: 'dev_user_002', replyToNickname: '数码控' }
+  // 考研座位
+  [P[0]._id]: [
+    cmt(P[0], 'dev_user_002', '数码控', 'av2', '谢谢提醒！已经约到了，三楼窗边位置超棒', 0.5),
+    cmt(P[0], 'dev_user_003', '运动达人', 'av3', '考研的同学们加油！', 0.5),
+    cmt(P[0], 'dev_user_001', '校园小助手', 'avatar', '不客气，大家互相帮助～座位还剩30个左右', 0.3, 'dev_user_002', '数码控')
   ],
-  [mockFeedPosts[3]._id]: [
-    { _id: uid('cmt'), postId: mockFeedPosts[3]._id, userId: 'dev_user_005', userNickname: '爱美女孩', userAvatar: img('av5', 100, 100), content: '太好看了！用什么相机拍的？', createdAt: daysAgo(1) },
-    { _id: uid('cmt'), postId: mockFeedPosts[3]._id, userId: 'dev_user_012', userNickname: '摄影协会', userAvatar: img('av12', 100, 100), content: '索尼A7M4 + 24-70GM2', createdAt: daysAgo(1), replyTo: 'dev_user_005', replyToNickname: '爱美女孩' },
-    { _id: uid('cmt'), postId: mockFeedPosts[3]._id, userId: 'dev_user_007', userNickname: '时尚达人', userAvatar: img('av7', 100, 100), content: '拿来做壁纸了！', createdAt: daysAgo(1) }
+  // 篮球场
+  [P[1]._id]: [
+    cmt(P[1], 'dev_user_007', '时尚达人', 'av7', '我来！带我一个', 2),
+    cmt(P[1], 'dev_user_008', '跑步爱好者', 'av8', '新地板确实不错，昨天刚去踩过', 1.5),
+    cmt(P[1], 'dev_user_003', '运动达人', 'av3', '已经凑了8个人了，再组一队！', 1, 'dev_user_007', '时尚达人'),
+    cmt(P[1], 'dev_user_015', '吉他手', 'av15', '打完球正好来看我们周五的音乐会哈哈', 0.5)
+  ],
+  // 螺蛳粉
+  [P[2]._id]: [
+    cmt(P[2], 'dev_user_005', '爱美女孩', 'av5', '今天中午就去吃！', 5),
+    cmt(P[2], 'dev_user_001', '校园小助手', 'avatar', '加酸笋绝了，不过味道确实有点大', 4),
+    cmt(P[2], 'dev_user_012', '摄影协会', 'av12', '窗口在几楼？明天去试试', 3),
+    cmt(P[2], 'dev_user_011', '美食探店家', 'av11', '二楼靠电梯那边！记得多加腐竹', 2.5, 'dev_user_012', '摄影协会'),
+    cmt(P[2], 'dev_user_014', '猫奴一枚', 'av14', '今天去吃了！真的好吃，就是排了20分钟队', 1)
+  ],
+  // 银杏大道照片
+  [P[3]._id]: [
+    cmt(P[3], 'dev_user_005', '爱美女孩', 'av5', '太好看了！拿来做壁纸了～', 22),
+    cmt(P[3], 'dev_user_007', '时尚达人', 'av7', '第二张的光影绝了', 20),
+    cmt(P[3], 'dev_user_012', '摄影协会', 'av12', '索尼A7M4 + 24-70GM2拍的，谢谢喜欢～', 19, 'dev_user_005', '爱美女孩'),
+    cmt(P[3], 'dev_user_003', '运动达人', 'av3', '明天带女朋友去拍一组', 10)
+  ],
+  // 拼单防晒霜
+  [P[4]._id]: [
+    cmt(P[4], 'dev_user_007', '时尚达人', 'av7', '我我我！加我一个', 20),
+    cmt(P[4], 'dev_user_005', '爱美女孩', 'av5', '私聊你了～还差一个位置', 18, 'dev_user_007', '时尚达人'),
+    cmt(P[4], 'dev_user_011', '美食探店家', 'av11', '拼完了吗？我也想要', 10)
+  ],
+  // 考研书
+  [P[5]._id]: [
+    cmt(P[5], 'dev_user_002', '数码控', 'av2', '多少钱出？', 18),
+    cmt(P[5], 'dev_user_013', '考研er', 'av13', '50块包邮，全新没用过', 17, 'dev_user_002', '数码控'),
+    cmt(P[5], 'dev_user_001', '校园小助手', 'avatar', '已私信，诚心要', 10)
+  ],
+  // 小橘猫
+  [P[6]._id]: [
+    cmt(P[6], 'dev_user_005', '爱美女孩', 'av5', '好可爱啊啊啊！我明天要去看看它', 40),
+    cmt(P[6], 'dev_user_009', '动漫社社长', 'av9', '这只猫我见过！好像是楼下超市阿姨养的', 35),
+    cmt(P[6], 'dev_user_014', '猫奴一枚', 'av14', '真的吗？那我明天问问阿姨', 30, 'dev_user_009', '动漫社社长'),
+    cmt(P[6], 'dev_user_011', '美食探店家', 'av11', '我上次还给它喂了火腿肠，超乖的', 20)
+  ],
+  // 露天音乐会
+  [P[7]._id]: [
+    cmt(P[7], 'dev_user_003', '运动达人', 'av3', '期待！唱什么歌？', 40),
+    cmt(P[7], 'dev_user_015', '吉他手', 'av15', '有周杰伦、陈奕迅的，还有原创曲目！', 39, 'dev_user_003', '运动达人'),
+    cmt(P[7], 'dev_user_012', '摄影协会', 'av12', '我来帮你们拍照记录～', 30)
+  ],
+  // Python代写
+  [P[8]._id]: [
+    cmt(P[8], 'dev_user_002', '数码控', 'av2', '学长能帮看下爬虫作业吗？', 60),
+    cmt(P[8], 'dev_user_006', '编程小能手', 'av6', '可以的，私聊发我要求', 58, 'dev_user_002', '数码控'),
+    cmt(P[8], 'dev_user_010', '学霸笔记', 'av10', '推荐！上次帮我做了数据可视化，分很高', 40)
+  ],
+  // 晨跑
+  [P[9]._id]: [
+    cmt(P[9], 'dev_user_001', '校园小助手', 'avatar', '6:30有点早……能不能7点？', 50),
+    cmt(P[9], 'dev_user_008', '跑步爱好者', 'av8', '可以协商！7点也行，私聊加群', 48, 'dev_user_001', '校园小助手'),
+    cmt(P[9], 'dev_user_013', '考研er', 'av13', '跑完步正好去自习室，完美', 30)
+  ],
+  // 动漫社招新
+  [P[10]._id]: [
+    cmt(P[10], 'dev_user_005', '爱美女孩', 'av5', '不会画画可以加吗？纯看番那种', 80),
+    cmt(P[10], 'dev_user_009', '动漫社社长', 'av9', '当然可以！看番也是我们重要活动哈哈', 78, 'dev_user_005', '爱美女孩'),
+    cmt(P[10], 'dev_user_015', '吉他手', 'av15', '你们社有没有会编曲的？想合作', 50)
+  ],
+  // 概率论笔记
+  [P[11]._id]: [
+    cmt(P[11], 'dev_user_002', '数码控', 'av2', '11111，期末就靠你了', 100),
+    cmt(P[11], 'dev_user_005', '爱美女孩', 'av5', '1！求求了，概率论好难', 90),
+    cmt(P[11], 'dev_user_003', '运动达人', 'av3', '111', 85),
+    cmt(P[11], 'dev_user_007', '时尚达人', 'av7', '+1，需要需要', 80),
+    cmt(P[11], 'dev_user_010', '学霸笔记', 'av10', '超过20个人了！今晚整理好发网盘，大家关注一下后续帖子', 70)
   ]
 }
 
