@@ -2,4 +2,4 @@ name = "secondhandeshop"
 compatibility_date = "2026-06-11"
 
 [assets]
-directory = "./dist"
+directory = "./dist/build/h5"
