@@ -1,19 +1,20 @@
-interface Env {
-  ASSETS: { fetch: (req: Request) => Promise<Response> };
-}
-
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
-    const url = new URL(request.url);
+  async fetch(request: Request, env: any): Promise<Response> {
+    try {
+      const assets = env.ASSETS;
+      if (!assets) {
+        return new Response('ASSETS binding not found', { status: 500 });
+      }
 
-    // Try static assets first
-    const assetResponse = await env.ASSETS.fetch(request);
-    if (assetResponse.status !== 404) {
-      return assetResponse;
+      let response = await assets.fetch(request);
+      if (response.status !== 404) return response;
+
+      return assets.fetch(new Request(new URL('/index.html', request.url)));
+    } catch (e: any) {
+      return new Response(`Worker error: ${e.message}\n${e.stack || ''}`, {
+        status: 500,
+        headers: { 'content-type': 'text/plain' },
+      });
     }
-
-    // SPA fallback: serve index.html for any non-asset path
-    const indexRequest = new Request(new URL('/', request.url), request);
-    return env.ASSETS.fetch(indexRequest);
   },
 };
