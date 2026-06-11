@@ -7,6 +7,11 @@
   "uniStatistics": {
     "enable": false
   },
+  "h5": {
+    "router": {
+      "mode": "hash"
+    }
+  },
   "mp-weixin": {
     "appid": "",
     "setting": {
