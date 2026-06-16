@@ -39,12 +39,13 @@ export function mockPaginated<T>(list: T[], page: number, pageSize: number) {
 
 // ========== 用户 ==========
 
-/** 模拟账号密码登录 — 凭据从 .env 读取，不硬编码在源码中 */
-const mockEmail = import.meta.env.VITE_MOCK_ACCOUNT_EMAIL || 'admin@test.com'
-const mockPassword = import.meta.env.VITE_MOCK_ACCOUNT_PASSWORD || 'admin123'
+/** 模拟账号密码登录 — 凭据从 .env 读取，仅开发环境生效 */
+const mockEmail = import.meta.env.VITE_MOCK_ACCOUNT_EMAIL
+const mockPassword = import.meta.env.VITE_MOCK_ACCOUNT_PASSWORD
 
-export const mockAccounts: Record<string, { password: string; user: UserProfile }> = {
-  [mockEmail]: { password: mockPassword, user: null as unknown as UserProfile }
+export const mockAccounts: Record<string, { password: string; user: UserProfile }> = {}
+if (mockEmail && mockPassword) {
+  mockAccounts[mockEmail] = { password: mockPassword, user: null as unknown as UserProfile }
 }
 
 export const mockUser: UserProfile = {
@@ -64,7 +65,9 @@ export const mockUser: UserProfile = {
 }
 
 // 绑定测试账号到 mockUser
-mockAccounts[mockEmail].user = mockUser
+if (mockEmail && mockAccounts[mockEmail]) {
+  mockAccounts[mockEmail].user = mockUser
+}
 
 // ========== 商品 ==========
 
